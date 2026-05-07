@@ -1,0 +1,297 @@
+/* ========================= */
+/* 🌍 STYLE GLOBAL DU SITE */
+/* ========================= */
+
+body { /* On cible tout le corps de la page */
+    font-family: Arial, sans-serif; /* Police utilisée sur toute la page est Arial sinon utilise police du systeme sans-serif */
+    margin: 0; /* Supprime les marges par défaut du navigateur(supprime l'espace vide autour de la page */
+    padding: 0; /* Supprime les espaces internes par défaut(evite que le contenu ne touche les bords */
+    background-color: #f4f6f9; /* Couleur de fond gris très clair */
+    color: #333; /* Couleur du texte (gris foncé pour lisibilité) */
+    text-align: left; /*texte à gauche */
+}
+
+/* ========================= */
+/* 🔝 HEADER (HAUT DE PAGE) */
+/* ========================= */
+
+header { /* Zone du haut du site */
+    background-color: #1e3a8a; /* Fond bleu foncé */
+    color: white; /* Texte en blanc */
+    padding: 20px; /* Espace intérieur */
+    text-align: center; /* Centre le texte horizontalement */
+}
+
+header h1 { /* On cible le titre dans le header */
+    margin-top: 50px; /* espace en haut du titre */
+    margin-bottom: 50px; /* espace en bas du titre */
+    margin-right: 20px; /* espace à droite du titre */
+    margin-left: 20px; /* espace à gauche du titre */
+    font-size: 28px; /* Taille du texte du titre */
+}
+
+/* ========================= */
+/* 🧭 MENU DE NAVIGATION */
+/* ========================= */
+
+nav { /* Barre de navigation */
+    background-color: #111827; /* Fond noir/gris très foncé */
+    padding: 10px; /* Espace intérieur */
+    text-align: center; /* Centre les liens */
+}
+
+nav a { /* Tous les liens dans le nav */
+    color: white; /* Couleur des liens */
+    text-decoration: none; /* Supprime le soulignement */
+    margin: 0 15px; /* Espace entre les liens */
+    font-weight: bold; /* Texte en gras */
+    transition: 0.5s;
+}
+
+
+nav a:hover { /* Effet au survol */
+    color: #2563eb; /* Bleu plus clair */
+    transform: rotate(360deg); /* animation(scale=zoom, translateX=deplacement */
+}
+/* ========================= */
+/* 📦 CONTENU PRINCIPAL */
+/* ========================= */
+
+main { /* Contenu principal de la page */
+    padding: 20px; /* Espace intérieur global */
+}
+
+/* ========================= */
+/* 🧱 SECTIONS (CARTES) */
+/* ========================= */
+
+section { /* Chaque bloc de contenu */
+    background-color: white; /* Fond blanc */
+    margin-left: 0px auto; /* Espace extérieur + centrage horizontal */
+    margin-bottom: 20px;
+    padding: 20px; /* Espace intérieur */
+    max-width: 900px; /* Largeur maximale */
+    border-radius: 10px; /* Coins arrondis */
+    box-shadow: 0px 2px 8px rgba(28, 9, 194, 0.1); /* Ombre légère */
+    
+}
+
+/* EFFET AU SURVOL */
+section:hover {
+    transform: scale(1.05);
+}
+
+
+/* ========================= */
+/* 🖼️ IMAGES */
+/* ========================= */
+
+img { /* Toutes les images */
+    width: 100%; /* Prend toute la largeur disponible */
+    height: auto; /* Prend toute la hauteur disponible */
+    max-width: 100px; /* Taille maximale */
+    border-radius: 10px; /* Coins arrondis */
+    display: block; /* Permet centrage propre */
+    margin: 0px auto; /* Centre l'image */
+}
+
+/* ========================= */
+/* 📋 LISTES */
+/* ========================= */
+
+ul, ol { /* Listes non ordonnées et ordonnées */
+    padding-left: 20px; /* Décalage à gauche */
+}
+
+/* ========================= */
+/* 📊 TABLEAU */
+/* ========================= */
+
+table { /* Tableau entier */
+    width: 100%; /* Prend toute la largeur */
+    border-collapse: collapse; /* Fusionne les bordures */
+    margin-top: 10px; /* Espace au-dessus */
+}
+
+th { /* Cellules d’en-tête */
+    background-color: #1e3a8a; /* Fond bleu */
+    color: white; /* Texte blanc */
+    padding: 10px; /* Espace intérieur */
+    text-align: center;
+}
+
+td { /* Cellules normales */
+    padding: 10px; /* Espace intérieur */
+    border: 1px solid #d8cdcd; /* Bordure fine grise(epaisseur style(dashed ou dotted) et couleur) */
+    text-align: center; /* Texte centré */
+}
+
+/* ========================= */
+/* 🧾 FORMULAIRE */
+/* ========================= */
+
+form { /* Bloc formulaire */
+    display: grid; /* Active flexbox */
+    grid-template-columns: 1fr 2fr 1fr 1fr ; /* Aligne verticalement */
+    gap: 10px; /* Espace entre éléments */
+}
+
+input { /* Champs de saisie */
+    padding: 10px; /* Espace intérieur */
+    border: 1px solid #ccc; /* Bordure grise */
+    border-radius: 5px; /* Coins arrondis */
+}
+
+button { /* Bouton */
+    padding: 10px; /* Espace intérieur */
+    background-color: #1e3a8a; /* Fond bleu */
+    color: white; /* Texte blanc */
+    border: none; /* Pas de bordure */
+    border-radius: 5px; /* Coins arrondis */
+    cursor: pointer; /* Curseur main */
+    animation: move 0s infinite;
+}
+
+@keyframes move {
+    0% {transform: translateX(0);}
+    100% {transform: translateX(300px);}
+}
+/* ========================= */
+/* 🎥 VIDÉO */
+/* ========================= */
+
+video { /* Élément vidéo */
+    display: block; /* Bloc */
+    margin: 0 auto; /* Centre horizontalement */
+    border-radius: 10px; /* Coins arrondis */
+    max-width: 100%; /* Responsive */
+}
+
+/* ========================= */
+/* 🧩 CONTENEURS */
+/* ========================= */
+
+div { /* Toutes les div */
+    margin-top: 10px; /* Espace au-dessus */
+    position: relative; /* l'element se deplace par rapport à sa position d'origine */
+    top : 20px;
+    left : 10px;
+}
+
+span { /* Petit texte dans une phrase */
+    color: #1e3a8a; /* Couleur bleue */
+    font-weight: bold; /* Texte en gras */
+    position: fixed; /* l'element reste fixe sur l'ecran meme quant on defile(contrairement a absolute qui n'est pas fixe */
+    top: 0;
+    right: 100px;
+    width: 100;
+}
+
+/* paragraphe normal (déjà géré par p {}) */
+
+/* paragraphe important */
+.important {
+    color: red;
+    font-weight: bold; /* epaisseur du texte (normal=normal, 100=tres fin, bold=gras, 900=tres gras*/
+    position: sticky; /* l'element reste fixe a partir d'un seuil (bottom = 0)sur l'ecran jusqu'a ce que le parent disparait */
+    bottom: 0;
+}
+
+/* paragraphe unique */
+#special {
+    color: blue;
+    font-size: 18px; /* la taille du texte */
+}
+
+/* ========================= */
+/* 🔻 FOOTER */
+/* ========================= */
+
+footer { /* Bas de page */
+    background-color: #111827; /* Fond sombre */
+    color: white; /* Texte blanc */
+    text-align: center; /* Centre le texte */
+    padding: 15px; /* Espace intérieur */
+    margin-top: 30px; /* Espace au-dessus */
+}
+
+/* ========================= */
+/* 📱 VERSION MOBILE */
+/* ========================= */
+
+@media (max-width: 600px) {
+
+    /* Navigation */
+    nav {
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    /* Liens du menu */
+    nav a {
+
+        display: block;
+
+        width: 100%;
+
+        text-align: center;
+
+        margin-bottom: 10px;
+    }
+
+    /* Sections */
+    section {
+
+        width: 90%;
+
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+    /* Images */
+    img {
+
+        width: 100%;
+
+        height: auto;
+    }
+
+    /* Titres */
+    h1 {
+
+        font-size: 24px;
+    }
+
+    h2 {
+
+        font-size: 20px;
+    }
+}
+/* Alignement horizontal */
+    /*justify-content: space-between;*/
+
+    /*
+    OPTIONS POSSIBLES :
+
+    center
+    flex-start
+    flex-end
+    space-between
+    space-around
+    space-evenly
+    */
+
+    /* Alignement vertical */
+    /*align-items: center;*/
+
+    /*
+    OPTIONS POSSIBLES :
+
+    center
+    flex-start
+    flex-end
+    stretch
+    */
